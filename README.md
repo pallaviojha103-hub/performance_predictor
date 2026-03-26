@@ -1,7 +1,7 @@
 # performance_predictor
 Student Performance Predictor
 
-Project Overview
+Project Overview <br>
 The Student Performance Predictor is a simple AI-based project built using Python and machine learning. This project predicts a student’s academic performance based on study hours, attendance, and sleep hours. It helps students understand how their daily habits affect their academic results.
 The goal of this project is to demonstrate how artificial intelligence and machine learning can be used to solve real-world problems in education.
 
